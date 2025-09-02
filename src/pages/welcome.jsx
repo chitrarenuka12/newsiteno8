@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import welcomeImg from "../assets/welcome.jpg";
+import welcomeImg from "../assets/login8.jpg";
 import logoImg from "../assets/logo.png";
 
 const welcomeTranslations = {
